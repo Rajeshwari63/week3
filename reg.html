@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Welcome to Bootstagram Website</title>
+  <style>
+    body {
+      background-color: #f0f2f5;
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 28px;
+      color: #333;
+    }
+
+    .form-container {
+      background-color: #fff;
+      width: 500px;
+      margin: 30px auto;
+      padding: 30px;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+    }
+
+    td {
+      padding: 10px;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    textarea {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 15px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 5px;
+    }
+
+    .form-buttons {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    input[type="button"],
+    input[type="reset"] {
+      padding: 10px 20px;
+      font-size: 15px;
+      margin: 0 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    input[type="button"] {
+      background-color: #007bff;
+      color: white;
+    }
+
+    input[type="reset"] {
+      background-color: #6c757d;
+      color: white;
+    }
+
+    .mandatory-note {
+      text-align: center;
+      color: red;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+  </style>
+
+  <script type="text/javascript">
+    function validate() {
+      alert("Form submitted successfully (dummy validation)");
+    }
+  </script>
+</head>
+
+<body>
+  <h1>Registration Form</h1>
+  <div class="form-container">
+    <form>
+      <table>
+        <tr>
+          <td><b>Username:*</b></td>
+          <td><input type="text" name="Username"></td>
+        </tr>
+
+        <tr>
+          <td><b>Password:*</b></td>
+          <td><input type="password" name="Password"></td>
+        </tr>
+
+        <tr>
+          <td><b>Email ID:*</b></td>
+          <td><input type="text" name="Email"></td>
+        </tr>
+
+        <tr>
+          <td><b>Phone No:*</b></td>
+          <td><input type="text" name="phno"></td>
+        </tr>
+
+        <tr>
+          <td><b>Gender:*</b></td>
+          <td>
+            <label><input type="radio" name="gen" value="male"> Male</label>
+            <label><input type="radio" name="gen" value="female"> Female</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td><b>Language Known:*</b></td>
+          <td>
+            <label><input type="checkbox" name="lang" value="English"> English</label><br>
+            <label><input type="checkbox" name="lang" value="Telugu"> Telugu</label>
+          </td>
+        </tr>
+
+        <tr>
+          <td><b>Address:*</b></td>
+          <td><textarea name="address" rows="4" cols="30"></textarea></td>
+        </tr>
+      </table>
+
+      <div class="form-buttons">
+        <input type="button" value="SUBMIT" onclick="validate()">
+        <input type="reset" value="RESET">
+      </div>
+
+      <div class="mandatory-note">
+        * Fields are mandatory
+      </div>
+    </form>
+  </div>
+</body>
+</html>
